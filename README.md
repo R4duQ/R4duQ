@@ -19,7 +19,7 @@
 
   <br><br>
 
-  <img height="170px" src="https://github-readme-activity-graph.vercel.app/graph?username=R4duQ&theme=tokyonight&hide_border=true&area=true" alt="Activity graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=R4duQ&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
   <br>
 
